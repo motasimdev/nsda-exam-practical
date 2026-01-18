@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Portfolio</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                        <div class="navbar-nav">
+                            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                            <a class="nav-link" href="about.html">About</a>
+                            <a class="nav-link" href="portfolio.html">Portfolio</a>
+                            <a class="nav-link" href="services.html">Services</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- =================== -->
+    <section class="title">
+        <div class="container">
+            <div class="text-center py-3">
+                <h2>Welcome to My Contact Page</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== -->
+    <section class="py-5 aboutMe">
+        <div class="container">
+           <form class="row g-3 needs-validation" novalidate>
+    <div class="col-md-6">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" required>
+        <div class="invalid-feedback">
+            Please enter your name.
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" required>
+        <div class="invalid-feedback">
+            Please enter a valid email.
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" minlength="6" required>
+        <div class="invalid-feedback">
+            Password must be at least 6 characters.
+        </div>
+    </div>
+
+    <div class="col-12">
+        <label class="form-label">Address</label>
+        <input type="text" class="form-control" required>
+        <div class="invalid-feedback">
+            Address is required.
+        </div>
+    </div>
+
+    <div class="col-12">
+        <label class="form-label">Phone</label>
+        <input type="tel" class="form-control" pattern="[0-9]{10}" required>
+        <div class="invalid-feedback">
+            Enter a valid 10-digit phone number.
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <label class="form-label">City</label>
+        <input type="text" class="form-control" required>
+        <div class="invalid-feedback">
+            City is required.
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <label class="form-label">State</label>
+        <select class="form-select" required>
+            <option value="">Choose...</option>
+            <option>State 1</option>
+            <option>State 2</option>
+        </select>
+        <div class="invalid-feedback">
+            Please select a state.
+        </div>
+    </div>
+
+    <div class="col-md-2">
+        <label class="form-label">Zip</label>
+        <input type="text" class="form-control" pattern="[0-9]{5}" required>
+        <div class="invalid-feedback">
+            Enter a valid ZIP code.
+        </div>
+    </div>
+
+    <div class="col-12">
+        <div class="form-check">
+            <input class="form-check-input" type="checkbox" required>
+            <label class="form-check-label">
+                Agree to terms
+            </label>
+            <div class="invalid-feedback">
+                You must agree before submitting.
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <button class="btn btn-primary" type="submit">Sign in</button>
+    </div>
+</form>
+
+        </div>
+    </section>
+    <!-- ============ -->
+
+    <!-- ============ -->
+    <section class="py-5 career">
+        <div class="container">
+            <div class="text-center ">
+                <h3 class="py-4">My Location</h3>
+                <div class="">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.457440871054!2d90.3675904!3d23.79674315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c1f2ca7ea815%3A0xd448000766cc5ff9!2sMirpur%201%20Bus%20Stand!5e0!3m2!1sen!2sbd!4v1768731320681!5m2!1sen!2sbd"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ============ -->
+    <footer class="">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
+                <div class="col mb-3"> <a href="/"
+                        class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
+                        aria-label="Bootstrap">
+                        <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                            <use xlink:href="#bootstrap"></use>
+                        </svg> </a>
+                    <p class="text-body-secondary">© 2025</p>
+                </div>
+                <div class="col mb-3"></div>
+                <div class="col mb-3">
+                    <h5>Section</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                    </ul>
+                </div>
+                <div class="col mb-3">
+                    <h5>Section</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                    </ul>
+                </div>
+                <div class="col mb-3">
+                    <h5>Section</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

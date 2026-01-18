@@ -1,0 +1,58 @@
+.navbar {
+    background: gray;
+}
+
+.nav-link {
+    color: aliceblue;
+}
+
+.nav-link:hover {
+    color: black;
+    transition: all;
+    transition-duration: 0.3s;
+}
+
+.aboutMe {
+    background-color: lightgrey;
+}
+
+.career {
+    background-color: rgb(230, 231, 231);
+}
+
+.Services {
+    background-color: lightgrey;
+}
+
+.serviceItem {
+    background-color: rgb(247, 242, 242);
+}
+
+.title {
+    background-color: rgb(230, 231, 231);
+}
+
+/* =======about============= */
+
+.client-logo img {
+    max-width: 80px;
+}
+
+.client-name {
+    font-size: 10px;
+    font-weight: 600;
+    color: #555;
+}
+
+
+.carousel-item {
+    padding: 20px 0;
+}
+
+.blockquote {
+    font-size:16px;
+    font-style: italic;
+}
+.list-f{
+    color: black;
+}
